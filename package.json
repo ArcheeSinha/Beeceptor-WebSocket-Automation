@@ -1,0 +1,14 @@
+{
+  "name": "beeceptor-websocket-automation",
+  "version": "1.0.0",
+  "description": "Playwright end-to-end test for a Beeceptor WebSocket rule.",
+  
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:ui": "playwright test --project=chromium --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "dotenv": "^16.4.7"
+  }
+}
